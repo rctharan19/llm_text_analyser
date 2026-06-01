@@ -132,8 +132,4 @@ If the LLM call fails or returns unparseable output, `analyse_text()` returns an
 
 Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to change.
 
----
 
-## 📄 License
-
-[MIT](LICENSE)
